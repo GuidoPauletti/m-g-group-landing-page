@@ -27,31 +27,12 @@ export interface ProcessStage {
   deliverables: string[];
 }
 
-export interface CaseOutcome {
-  metric: string;
-  context: string;
+export interface ClientStory {
+  focus: string;
+  title: string;
   company: string;
   description: string;
 }
-
-export const HERO_METRICS = [
-  {
-    value: '18 Días',
-    label: 'Tiempo promedio desde el inicio hasta la oferta firmada',
-  },
-  {
-    value: '96%',
-    label: 'Tasa de retención a 12 meses en nuestras incorporaciones',
-  },
-  {
-    value: '100%',
-    label: 'Entrevistas, evaluación y onboarding gestionados por nosotros',
-  },
-  {
-    value: '45+',
-    label: 'Empresas en Buenos Aires y la región que escalan con M&G',
-  },
-];
 
 export const PROCESS_STAGES: ProcessStage[] = [
   {
@@ -83,9 +64,9 @@ export const PROCESS_STAGES: ProcessStage[] = [
     title: 'Terna Finalista y Cierre de Oferta',
     timeline: 'Días 13–18',
     description:
-      'Solo te reunís con los tres finalistas mejor calificados. Una vez elegido el perfil, gestionamos referencias laborales, negociación salarial y aceptación formal.',
+      'Solo te reunís con los finalistas mejor calificados. Una vez elegido el perfil, gestionamos referencias laborales, negociación salarial y aceptación formal.',
     deliverables: [
-      'Tres finalistas listos para decidir con dossier completo',
+      'Finalistas listos para decidir con dossier completo',
       'Verificación de referencias y antecedentes laborales',
       'Presentación de propuesta y acompañamiento en el cierre',
     ],
@@ -95,35 +76,35 @@ export const PROCESS_STAGES: ProcessStage[] = [
     title: 'Onboarding Día Uno y Seguimiento a 90 Días',
     timeline: 'Día 19–Día 90',
     description:
-      'La contratación no termina con la firma. Coordinamos el pre-onboarding documental, checklists de ingreso y seguimientos a los 30, 60 y 90 días para asegurar una integración sólida.',
+      'La contratación no termina con la firma. Coordinamos el pre-onboarding documental, checklists de ingreso y seguimientos periódicos para asegurar una integración sólida.',
     deliverables: [
       'Documentación previa al ingreso y hoja de ruta inicial',
-      'Plan de alineación 30-60-90 entre líder y nuevo ingreso',
-      'Garantía de permanencia por 90 días con cobertura de reemplazo',
+      'Plan de alineación entre líder y nuevo ingreso',
+      'Garantía de permanencia y cobertura de reemplazo',
     ],
   },
 ];
 
-export const CASE_OUTCOMES: CaseOutcome[] = [
+export const CLIENT_STORIES: ClientStory[] = [
   {
-    metric: '-54% Horas de Entrevista',
-    context: 'Para líderes de Ingeniería y Producto en el Q1',
+    focus: 'Tecnología y Producto',
+    title: 'Entrevistas técnicas estandarizadas sin sobrecargar a los líderes',
     company: 'Plataforma Fintech · Palermo, Buenos Aires',
     description:
-      'Reemplazamos los filtros internos informales por rúbricas estructuradas de M&G Group, reduciendo a la mitad el tiempo de entrevistas ejecutivas y cerrando 6 puestos senior en 5 semanas.',
+      'Reemplazamos los filtros internos informales por rúbricas estructuradas de M&G Group, liberando la agenda de los referentes técnicos para que solo participen en las instancias finales.',
   },
   {
-    metric: '14 Ingresos en 6 Semanas',
-    context: 'Cero rotación temprana a los 12 meses',
+    focus: 'Finanzas y Operaciones',
+    title: 'Selección integral y onboarding coordinado para expansión regional',
     company: 'Grupo Logístico Regional · Puerto Madero',
     description:
-      'Gestionamos la selección integral y el onboarding de especialistas en finanzas, cadena de suministro y operaciones previo a una expansión regional.',
+      'Gestionamos desde el mapeo inicial hasta la bienvenida en oficina de especialistas en finanzas, cadena de suministro y operaciones, unificando el estándar de incorporación.',
   },
 ];
 
 export const TESTIMONIAL = {
   quote:
-    'Antes de trabajar con M&G Group, nuestros gerentes dedicaban doce horas por semana a filtrar currículums desajustados. M&G tomó todo el circuito de entrevistas y el checklist de incorporación: en cuatro semanas sumamos dos controllers senior y un líder de finanzas que se integraron desde el primer día.',
+    'Antes de trabajar con M&G Group, nuestros gerentes dedicaban gran parte de su semana a filtrar currículums desajustados. M&G tomó todo el circuito de entrevistas y el checklist de incorporación: sumamos dos controllers senior y un líder de finanzas que se integraron con total fluidez desde el primer día.',
   author: 'Lucía Fernández',
   role: 'Directora de Operaciones (COO)',
   organization: 'AndesPay Solutions, Buenos Aires',

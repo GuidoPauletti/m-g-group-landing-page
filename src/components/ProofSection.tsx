@@ -1,4 +1,4 @@
-import { CASE_OUTCOMES, TESTIMONIAL } from '../data/recruitmentData';
+import { CLIENT_STORIES, TESTIMONIAL } from '../data/recruitmentData';
 
 export function ProofSection() {
   return (
@@ -8,10 +8,10 @@ export function ProofSection() {
           <div className="lg:col-span-5 space-y-6">
             <div>
               <p className="text-sm font-medium text-blue-700 mb-2">
-                Resultados Comprobados
+                Experiencia con Empresas
               </p>
               <h2 className="font-display text-3xl font-bold tracking-tight text-slate-900">
-                Velocidad medible sin resignar calidad ni encaje cultural.
+                Selección ágil y serena, sin resignar encaje cultural.
               </h2>
             </div>
 
@@ -29,25 +29,25 @@ export function ProofSection() {
           </div>
 
           <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
-            {CASE_OUTCOMES.map((outcome) => (
+            {CLIENT_STORIES.map((story) => (
               <div
-                key={outcome.metric}
+                key={story.title}
                 className="bg-slate-50/80 border border-slate-200 rounded-xl p-8 flex flex-col justify-between"
               >
                 <div>
-                  <p className="font-display text-3xl font-bold text-blue-700 tabular-nums tracking-tight">
-                    {outcome.metric}
+                  <p className="text-xs font-semibold text-blue-700">
+                    {story.focus}
                   </p>
-                  <p className="mt-1 text-sm font-semibold text-slate-900">
-                    {outcome.context}
-                  </p>
+                  <h3 className="mt-2 font-display text-xl font-bold text-slate-900">
+                    {story.title}
+                  </h3>
                   <p className="mt-4 text-sm text-slate-600 leading-relaxed">
-                    {outcome.description}
+                    {story.description}
                   </p>
                 </div>
 
                 <p className="mt-6 pt-4 border-t border-slate-200/80 text-xs font-medium text-slate-500">
-                  {outcome.company}
+                  {story.company}
                 </p>
               </div>
             ))}

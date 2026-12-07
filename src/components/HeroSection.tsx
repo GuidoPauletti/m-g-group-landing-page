@@ -1,5 +1,4 @@
 import { ArrowRight } from 'lucide-react';
-import { HERO_METRICS } from '../data/recruitmentData';
 import { ResilientImage } from './ResilientImage';
 
 interface HeroSectionProps {
@@ -10,7 +9,7 @@ interface HeroSectionProps {
 export function HeroSection({ onScheduleClick, onBrowseRolesClick }: HeroSectionProps) {
   return (
     <section className="bg-white border-b border-slate-200">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10 pt-12 pb-16 lg:pt-20 lg:pb-20">
+      <div className="max-w-7xl mx-auto px-6 lg:px-10 pt-12 pb-16 lg:pt-20 lg:pb-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
           <div className="lg:col-span-6 flex flex-col justify-center">
             <p className="text-sm font-medium text-blue-700 tracking-wide mb-4">
@@ -22,7 +21,7 @@ export function HeroSection({ onScheduleClick, onBrowseRolesClick }: HeroSection
             </h1>
 
             <p className="mt-6 text-base lg:text-lg text-slate-600 leading-relaxed max-w-xl">
-              En M&amp;G Group nos hacemos cargo de todo el circuito de selección e incorporación de tu empresa. Buscamos, entrevistamos por etapas, validamos referencias y acompañamos los primeros 90 días para que escales tu equipo con previsibilidad y sin fricción operativa.
+              En M&amp;G Group nos hacemos cargo de todo el circuito de selección e incorporación de tu empresa. Buscamos, entrevistamos por etapas, validamos referencias y acompañamos la integración inicial para que escales tu equipo con previsibilidad y sin fricción operativa.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-6">
@@ -55,19 +54,6 @@ export function HeroSection({ onScheduleClick, onBrowseRolesClick }: HeroSection
               />
             </div>
           </div>
-        </div>
-
-        <div className="mt-14 pt-10 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          {HERO_METRICS.map((item) => (
-            <div key={item.value} className="space-y-1.5">
-              <p className="font-display text-3xl font-bold text-slate-900 tabular-nums tracking-tight">
-                {item.value}
-              </p>
-              <p className="text-sm text-slate-600 leading-snug max-w-[26ch]">
-                {item.label}
-              </p>
-            </div>
-          ))}
         </div>
       </div>
     </section>

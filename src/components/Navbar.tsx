@@ -20,13 +20,18 @@ export function Navbar({ onStartHiring }: NavbarProps) {
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-slate-200/80">
+    <header className="sticky top-0 z-40 bg-white border-b border-slate-200/80">
       <div className="max-w-7xl mx-auto px-6 lg:px-10 h-16 flex items-center justify-between gap-8">
         <a
           href="#"
-          className="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700 rounded"
+          aria-label="M&G Group Inicio"
+          className="inline-flex items-center shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700 rounded"
         >
-          M&amp;G Group
+          <img
+            src="/assets/aistudio/Conceptos_de_Logo_M_G_Group_en_Azul_d9e8a80c.png"
+            alt="M&G Group"
+            className="h-10 sm:h-11 w-auto object-contain"
+          />
         </a>
 
         <nav
