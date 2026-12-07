@@ -1,0 +1,6 @@
+{
+  "name": "M&G Group",
+  "description": "Soluciones integrales de selección, entrevistas estructuradas e incorporación de talento en Buenos Aires.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
